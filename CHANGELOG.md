@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.5.5] - 2026-12-03
+
+### Changed
+- Align exact package dependencies to UGUI 16.3.1, Foundation 12.0.2.
+
 ## [0.5.4] - 2026-10-31
 
 ### Changed
