@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.5.6] - 2026-12-21
+
+### Changed
+- Require UGUI 16.3.2.
+
 ## [0.5.5] - 2026-12-03
 
 ### Changed
